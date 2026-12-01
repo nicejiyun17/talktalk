@@ -1,0 +1,14 @@
+{
+  "name": "toktok",
+  "version": "1.0.0",
+  "description": "1. Node.js 16 이상 설치 (https://nodejs.org) 2. 이 폴더에서 `node server.js` 3. 브라우저에서 http://localhost:3000 접속",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
